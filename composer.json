@@ -28,6 +28,9 @@
             "providers": [
                 "KuttohIsaac\\LaravelMpesaPackage\\MpesaServiceProvider"
             ]
+        },
+        "aliases": {
+            "Mpesa": "KuttohIsaac\\LaravelMpesaPackage\\Facades\\MpesaClientFacade"
         }
     },
 

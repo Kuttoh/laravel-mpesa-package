@@ -13,6 +13,8 @@ class MpesaServiceProvider extends ServiceProvider
 
 	public function register()
 	{
-		//
+		$this->app->bind('mpesa', function($app) {
+			return new MpesaClient();
+		});
 	}
 }
