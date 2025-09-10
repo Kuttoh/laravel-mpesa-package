@@ -1,0 +1,25 @@
+{
+    "name": "kuttohisaac/laravel-mpesa-package",
+    "description": "A package to provide MPESA API services for Laravel applications.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Kuttoh Isaac",
+            "email": "kuttohisaac@gmail.com",
+            "homepage": "https://github.com/kuttoh"
+        }
+    ],
+
+    "autoload": {
+        "psr-4": {
+            "KuttohIsaac\\LaravelMpesaPackage\\": "src"
+        }
+    },
+
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "require-dev": {
+        "orchestra/testbench": "^10.0"
+    }
+}
