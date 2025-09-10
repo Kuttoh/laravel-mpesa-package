@@ -17,9 +17,24 @@
         }
     },
 
+    "autoload-dev": {
+        "psr-4": {
+            "KuttohIsaac\\LaravelMpesaPackage\\Tests\\": "tests"
+        }
+    },
+
+    "extra": {
+        "laravel": {
+            "providers": [
+                "KuttohIsaac\\LaravelMpesaPackage\\MpesaServiceProvider"
+            ]
+        }
+    },
+
     "minimum-stability": "dev",
     "prefer-stable": true,
     "require-dev": {
-        "orchestra/testbench": "^10.0"
+        "orchestra/testbench": "^10.0",
+        "phpunit/phpunit": "^11.5"
     }
 }
