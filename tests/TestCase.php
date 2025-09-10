@@ -1,8 +1,8 @@
 <?php
 
-namespace KuttohIsaac\LaravelMpesaPackage\Tests;
+namespace Kuttoh\LaravelMpesaPackage\Tests;
 
-use KuttohIsaac\LaravelMpesaPackage\MpesaServiceProvider;
+use Kuttoh\LaravelMpesaPackage\MpesaServiceProvider;
 
 class TestCase extends \Orchestra\Testbench\TestCase
 {

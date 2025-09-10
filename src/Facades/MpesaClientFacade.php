@@ -1,6 +1,6 @@
 <?php
 
-namespace KuttohIsaac\LaravelMpesaPackage\Facades;
+namespace Kuttoh\LaravelMpesaPackage\Facades;
 
 use Illuminate\Support\Facades\Facade;
 

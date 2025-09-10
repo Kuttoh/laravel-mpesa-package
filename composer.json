@@ -1,5 +1,5 @@
 {
-    "name": "kuttohisaac/laravel-mpesa-package",
+    "name": "kuttoh/laravel-mpesa-package",
     "description": "A package to provide MPESA API services for Laravel applications.",
     "type": "library",
     "license": "MIT",
@@ -13,24 +13,24 @@
 
     "autoload": {
         "psr-4": {
-            "KuttohIsaac\\LaravelMpesaPackage\\": "src"
+            "Kuttoh\\LaravelMpesaPackage\\": "src"
         }
     },
 
     "autoload-dev": {
         "psr-4": {
-            "KuttohIsaac\\LaravelMpesaPackage\\Tests\\": "tests"
+            "Kuttoh\\LaravelMpesaPackage\\Tests\\": "tests"
         }
     },
 
     "extra": {
         "laravel": {
             "providers": [
-                "KuttohIsaac\\LaravelMpesaPackage\\MpesaServiceProvider"
+                "Kuttoh\\LaravelMpesaPackage\\MpesaServiceProvider"
             ]
         },
         "aliases": {
-            "Mpesa": "KuttohIsaac\\LaravelMpesaPackage\\Facades\\MpesaClientFacade"
+            "Mpesa": "Kuttoh\\LaravelMpesaPackage\\Facades\\MpesaClientFacade"
         }
     },
 

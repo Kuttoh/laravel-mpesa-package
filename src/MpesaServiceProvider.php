@@ -1,6 +1,6 @@
 <?php
 
-namespace KuttohIsaac\LaravelMpesaPackage;
+namespace Kuttoh\LaravelMpesaPackage;
 
 use Illuminate\Support\ServiceProvider;
 
